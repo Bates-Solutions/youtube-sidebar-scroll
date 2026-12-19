@@ -9,6 +9,8 @@
 
 A Chrome and Firefox extension that scrolls YouTube's recommended videos without scrolling the video out of view.
 
+[![Chrome Web Store](https://img.shields.io/chrome-web-store/v/iphoopncblppjjhgfalbolfdidfljefk?label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/sidebar-scroll-for-youtub/iphoopncblppjjhgfalbolfdidfljefk)
+[![Firefox Add-ons](https://img.shields.io/amo/v/sidebar-scroll-for-youtube?label=Firefox%20Add-ons)](https://addons.mozilla.org/firefox/addon/sidebar-scroll-for-youtube/)
 [![License: MIT](https://img.shields.io/github/license/Bates-Solutions/youtube-sidebar-scroll)](LICENSE)
 
 On a YouTube watch page, the recommendations column gets its own scrollbar, so you can keep
@@ -24,7 +26,12 @@ permissions beyond access to www.youtube.com.
 
 ## Install
 
-It isn't in the Chrome Web Store or on Firefox Add-ons yet. To install it from source:
+- **Chrome, Brave, Edge, Vivaldi:** [Chrome Web Store](https://chromewebstore.google.com/detail/sidebar-scroll-for-youtub/iphoopncblppjjhgfalbolfdidfljefk)
+- **Firefox desktop (140 or later):** [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/sidebar-scroll-for-youtube/)
+
+### From source
+
+To install it from source:
 
 1. Download this repo (**Code**, then **Download ZIP**) and unzip it, or `git clone` it.
 2. Open `chrome://extensions` and turn on **Developer mode** (top right).
@@ -45,10 +52,7 @@ In Firefox desktop (140 or later):
 If the sidebar still scrolls with the page, check that the add-on is allowed to run on
 www.youtube.com (**Manage Extension**, then **Permissions**): Firefox lets you turn that off.
 
-Firefox removes a temporary add-on when it restarts. To keep it installed before it's on Firefox
-Add-ons, sign it for yourself with `npx web-ext sign --channel=unlisted` (it needs a free
-Firefox Add-ons API key), or use Firefox Developer Edition or Nightly with
-`xpinstall.signatures.required` set to `false` in `about:config`.
+Firefox removes a temporary add-on when it restarts.
 
 ## How it works
 
