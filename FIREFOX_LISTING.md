@@ -1,5 +1,7 @@
 # Firefox Add-ons listing: copy & answers
 
+Published: https://addons.mozilla.org/firefox/addon/sidebar-scroll-for-youtube/. Kept as the record of what was submitted; update it alongside the listing.
+
 Paste these into the Firefox Add-ons Developer Hub (https://addons.mozilla.org/developers/) when you
 submit a new add-on. Edit to taste.
 
